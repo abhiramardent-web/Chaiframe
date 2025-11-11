@@ -1,0 +1,47 @@
+[00:00:09.215] Server  LOG      ✓ Ready in 6.3s
+[00:00:12.704] Server  LOG      ○ Compiling / ...
+[00:00:26.498] Server  WARN     ⚠ Cross origin request detected from 192.168.100.188 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:26.631] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:27.268] Browser ASSERT  true Menu should have at least 4 items
+[00:00:27.269] Browser ASSERT  true Snacks should have at least 3 items
+[00:00:27.269] Browser ASSERT  true Tiers should have at least 3 items
+[00:00:27.269] Browser ASSERT  true Events should have at least 3 items
+[00:00:28.334] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:28.894] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/mylogo.png" "received" null
+[00:00:29.420] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/mylogo.png" "received" null
+[00:00:30.921] Browser ASSERT  true Menu should have at least 4 items
+[00:00:30.921] Browser ASSERT  true Snacks should have at least 3 items
+[00:00:30.921] Browser ASSERT  true Tiers should have at least 3 items
+[00:00:30.921] Browser ASSERT  true Events should have at least 3 items
+[00:02:27.274] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:27.773] Browser ASSERT  true Menu should have at least 4 items
+[00:02:27.773] Browser ASSERT  true Snacks should have at least 3 items
+[00:02:27.773] Browser ASSERT  true Tiers should have at least 3 items
+[00:02:27.773] Browser ASSERT  true Events should have at least 3 items
+[00:05:36.332] Server  LOG      ✓ Compiled in 126ms
+[00:05:42.476] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:42.782] Browser ASSERT  true Menu should have at least 4 items
+[00:05:42.782] Browser ASSERT  true Snacks should have at least 3 items
+[00:05:42.782] Browser ASSERT  true Tiers should have at least 3 items
+[00:05:42.782] Browser ASSERT  true Events should have at least 3 items
+[00:06:25.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:25.689] Browser ASSERT  true Menu should have at least 4 items
+[00:06:25.690] Browser ASSERT  true Snacks should have at least 3 items
+[00:06:25.690] Browser ASSERT  true Tiers should have at least 3 items
+[00:06:25.690] Browser ASSERT  true Events should have at least 3 items
+[00:06:46.510] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:46.794] Browser ASSERT  true Menu should have at least 4 items
+[00:06:46.794] Browser ASSERT  true Snacks should have at least 3 items
+[00:06:46.794] Browser ASSERT  true Tiers should have at least 3 items
+[00:06:46.795] Browser ASSERT  true Events should have at least 3 items
+[00:07:28.721] Server  LOG      ✓ Compiled in 190ms
+[00:08:55.581] Server  LOG      ✓ Compiled in 126ms
+[00:10:01.382] Server  LOG      ✓ Compiled in 88ms
+[00:39:28.865] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:39:28.868] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:49:24.932] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:25.336] Browser ASSERT  true Menu should have at least 4 items
+[00:49:25.336] Browser ASSERT  true Snacks should have at least 3 items
+[00:49:25.336] Browser ASSERT  true Tiers should have at least 3 items
+[00:49:25.336] Browser ASSERT  true Events should have at least 3 items
